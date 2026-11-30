@@ -216,15 +216,11 @@
         "communicated_date": "early December 2026",
         "shipments": [
             {
-                "eta": "2026-11-30",
-                "quantity": 565
-            },
-            {
                 "eta": "2026-12-04",
                 "quantity": 32
             }
         ],
-        "total_quantity": 597
+        "total_quantity": 32
     },
     {
         "group": "Out of Stocks",
@@ -253,15 +249,10 @@
     {
         "group": "Next Month",
         "sku": "CS-HYTE-Y70-SMIKO-BE",
-        "description": "[BLK] HYTE SAKURA MIKO Y70 - EARLY BIRD",
+        "description": null,
         "communicated_date": "Early December 2026",
-        "shipments": [
-            {
-                "eta": "2026-11-30",
-                "quantity": 200
-            }
-        ],
-        "total_quantity": 200
+        "shipments": [],
+        "total_quantity": 0
     },
     {
         "group": "2+ Months Out",
@@ -274,15 +265,10 @@
     {
         "group": "Next Month",
         "sku": "CS-HYTE-Y70-SMIKO-WE",
-        "description": "[WHT] HYTE SAKURA MIKO Y70 - EARLY BIRD",
+        "description": null,
         "communicated_date": "Early December 2026",
-        "shipments": [
-            {
-                "eta": "2026-11-30",
-                "quantity": 200
-            }
-        ],
-        "total_quantity": 200
+        "shipments": [],
+        "total_quantity": 0
     },
     {
         "group": "This Month",
