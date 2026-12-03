@@ -5,7 +5,7 @@
         "description": "[PITCH BLACK] HYTE 12V 2x6 16 PIN SLEEVED PSU CABLE EXTENSION BUNDLE",
         "shipments": [
             {
-                "eta": null,
+                "eta": "2027-01-08",
                 "quantity": 220
             }
         ],
@@ -17,31 +17,15 @@
         "description": "[SNOW WHITE] HYTE 12V 2x6 SLEEVED PSU CABLE EXTENSION BUNDLE",
         "shipments": [
             {
-                "eta": "2026-12-04",
-                "quantity": 200
-            },
-            {
                 "eta": "2026-12-28",
                 "quantity": 300
             },
             {
-                "eta": null,
+                "eta": "2027-01-08",
                 "quantity": 220
             }
         ],
-        "total_quantity": 720
-    },
-    {
-        "category": "ARGBPWM",
-        "sku": "ACC-HYTE-ARGBPWM-HUB",
-        "description": "HYTE ARGB & PWM SMART HUB",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 400
-            }
-        ],
-        "total_quantity": 400
+        "total_quantity": 520
     },
     {
         "category": "FR12S",
@@ -237,311 +221,11 @@
     },
     {
         "category": "Service Parts",
-        "sku": "BX-Y70-006",
-        "description": "CA-Y516 Y70 SAKURA MIKO-EB COLOR BOX",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 20
-            }
-        ],
-        "total_quantity": 20
-    },
-    {
-        "category": "Service Parts",
-        "sku": "BX-Y70-007",
-        "description": "CA-Y517 Y70 TI INA COLOR BOX",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 20
-            }
-        ],
-        "total_quantity": 20
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-090",
-        "description": "CA-Y513 Y70 FFXIV-LEFT GLASS ASSEMBLY-CLEAR GLASS+UV PRINT",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 10
-            }
-        ],
-        "total_quantity": 10
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-091",
-        "description": "CA-Y513 Y70 FFXIV-FRONT GLASS ASSEMBLY-CLEAR GLASS+UV PRINT",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 10
-            }
-        ],
-        "total_quantity": 10
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-092",
-        "description": "CA-Y513 Y70 FFXIV-CORNER GLASS ASSEMBLY-CLEAR GLASS+UV PRINT",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 10
-            }
-        ],
-        "total_quantity": 10
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-093",
-        "description": "CA-Y513 Y70 FFXIV-SIDE PANEL ASSEMBLY-BLACK+SCREEN PRINT",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 10
-            }
-        ],
-        "total_quantity": 10
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-094",
-        "description": "CA-Y513 Y70 FFXIV COLOR STICKER",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 20
-            }
-        ],
-        "total_quantity": 20
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-095-B",
-        "description": "CA-Y516 Y70 SAKURA MIKO-EB BLACK-LEFT GLASS ASSEMBLY-CLEAR GLASS+UV PRINT",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 5
-            }
-        ],
-        "total_quantity": 5
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-095-W",
-        "description": "CA-Y516 Y70 SAKURA MIKO-EB WHITE-LEFT GLASS ASSEMBLY-CLEAR GLASS+UV PRINT",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 5
-            }
-        ],
-        "total_quantity": 5
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-096-B",
-        "description": "CA-Y516 Y70 SAKURA MIKO-EB BLACK-FRONT GLASS ASSEMBLY-CLEAR GLASS+UV PRINT",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 5
-            }
-        ],
-        "total_quantity": 5
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-096-W",
-        "description": "CA-Y516 Y70 SAKURA MIKO-EB WHITE-FRONT GLASS ASSEMBLY-CLEAR GLASS+UV PRINT",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 5
-            }
-        ],
-        "total_quantity": 5
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-097-B",
-        "description": "CA-Y516 Y70 SAKURA MIKO-EB BLACK-CORNER GLASS ASSEMBLY-CLEAR GLASS+UV PRINT",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 5
-            }
-        ],
-        "total_quantity": 5
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-097-W",
-        "description": "CA-Y516 Y70 SAKURA MIKO-EB WHITE-CORNER GLASS ASSEMBLY-CLEAR GLASS+UV PRINT",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 5
-            }
-        ],
-        "total_quantity": 5
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-098-B",
-        "description": "CA-Y516 Y70 SAKURA MIKO-EB BLACK-SIDE PANEL ASSEMBLY-BLACK+SCREEN PRINT(877C,176C)",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 5
-            }
-        ],
-        "total_quantity": 5
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-098-W",
-        "description": "CA-Y516 Y70 SAKURA MIKO-EB WHITE-SIDE PANEL ASSEMBLY-WHITE+SCREEN PRINT(877C,176C)",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 5
-            }
-        ],
-        "total_quantity": 5
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-099-B",
-        "description": "CA-Y516 Y70 SAKURA MIKO-EB BLACK-TOP PANEL ASSEMBLY-BLACK+SCREEN PRINT(877C)",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 5
-            }
-        ],
-        "total_quantity": 5
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-099-W",
-        "description": "CA-Y516 Y70 SAKURA MIKO-EB WHITE-TOP PANEL ASSEMBLY-WHITE+SCREEN PRINT(877C)",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 5
-            }
-        ],
-        "total_quantity": 5
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-100-B",
-        "description": "CA-Y516 Y70 SAKURA MIKO-EB BLACK-USB MODULE-BLACK",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 5
-            }
-        ],
-        "total_quantity": 5
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-100-W",
-        "description": "CA-Y516 Y70 SAKURA MIKO-EB WHITE-USB MODULE-WHITE",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 5
-            }
-        ],
-        "total_quantity": 5
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-101",
-        "description": "CA-Y516 Y70 SAKURA MIKO-EB LANYARD",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 10
-            }
-        ],
-        "total_quantity": 10
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-102",
-        "description": "CA-Y517 Y70 TI INA-LEFT GLASS ASSEMBLY-CLEAR GLASS+UV PRINT",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 10
-            }
-        ],
-        "total_quantity": 10
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-103",
-        "description": "CA-Y517 Y70 TI INA-FRONT GLASS ASSEMBLY-CLEAR GLASS+UV PRINT",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 10
-            }
-        ],
-        "total_quantity": 10
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-104",
-        "description": "CA-Y517 Y70 TI INA-SIDE PANEL ASSEMBLY-PURPLE (7669C) +SCREEN PRINT (1365C)",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 10
-            }
-        ],
-        "total_quantity": 10
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-105",
-        "description": "CA-Y517 Y70 TI INA-TOP PANEL ASSEMBLY-PURPLE (7669C) +SCREEN PRINT (1365C)",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 10
-            }
-        ],
-        "total_quantity": 10
-    },
-    {
-        "category": "Service Parts",
-        "sku": "PARTS-Y70-106",
-        "description": "CA-Y517 Y70 TI INA-USB MODULE-BLACK",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 10
-            }
-        ],
-        "total_quantity": 10
-    },
-    {
-        "category": "Service Parts",
         "sku": "PARTS-Y70-107",
         "description": "PCIE RISER CABLE-PURPLE 7669C",
         "shipments": [
             {
-                "eta": "2026-12-28",
+                "eta": "2026-12-24",
                 "quantity": 10
             }
         ],
@@ -622,10 +306,10 @@
             },
             {
                 "eta": null,
-                "quantity": 896
+                "quantity": 866
             }
         ],
-        "total_quantity": 908
+        "total_quantity": 878
     },
     {
         "category": "Uncategorized",
@@ -638,10 +322,10 @@
             },
             {
                 "eta": null,
-                "quantity": 896
+                "quantity": 863
             }
         ],
-        "total_quantity": 909
+        "total_quantity": 876
     },
     {
         "category": "Uncategorized",
@@ -733,12 +417,12 @@
                 "quantity": 580
             },
             {
-                "eta": null,
-                "quantity": 580
+                "eta": "2027-01-08",
+                "quantity": 579
             },
             {
-                "eta": null,
-                "quantity": 580
+                "eta": "2027-01-08",
+                "quantity": 581
             }
         ],
         "total_quantity": 1740
@@ -749,7 +433,7 @@
         "description": "[SNOW WHITE] IBP Y50 RGB CASE",
         "shipments": [
             {
-                "eta": null,
+                "eta": "2027-01-08",
                 "quantity": 580
             }
         ],
@@ -794,5 +478,33 @@
             }
         ],
         "total_quantity": 600
+    },
+    {
+        "category": "y70",
+        "sku": "CS-HYTE-Y70-B",
+        "description": "[BLK] HYTE Y70  CASE",
+        "shipments": [
+            {
+                "eta": "2026-12-28",
+                "quantity": 536
+            },
+            {
+                "eta": null,
+                "quantity": 114
+            }
+        ],
+        "total_quantity": 650
+    },
+    {
+        "category": "y70",
+        "sku": "CS-HYTE-Y70-BR",
+        "description": "[BLK/RED] HYTE Y70  CASE",
+        "shipments": [
+            {
+                "eta": "2026-12-28",
+                "quantity": 29
+            }
+        ],
+        "total_quantity": 29
     }
 ]

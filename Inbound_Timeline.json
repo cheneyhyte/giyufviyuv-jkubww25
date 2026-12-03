@@ -74,28 +74,18 @@
     {
         "group": "2+ Months Out",
         "sku": "ACC-HYTE-PCIE50-BB",
-        "description": "[PITCH BLACK] HYTE PCIE50 HYPER RISER",
+        "description": null,
         "communicated_date": "Late November",
-        "shipments": [
-            {
-                "eta": "2026-12-07",
-                "quantity": 400
-            }
-        ],
-        "total_quantity": 400
+        "shipments": [],
+        "total_quantity": 0
     },
     {
         "group": "Out of Stocks",
         "sku": "ACC-HYTE-PCIE50-BR",
-        "description": "[BLACK CHERRY] HYTE PCIE50 HYPER RISER",
+        "description": null,
         "communicated_date": null,
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 60
-            }
-        ],
-        "total_quantity": 60
+        "shipments": [],
+        "total_quantity": 0
     },
     {
         "group": "Out of Stocks",
@@ -112,19 +102,6 @@
         "communicated_date": null,
         "shipments": [],
         "total_quantity": 0
-    },
-    {
-        "group": "Out of Stocks",
-        "sku": "ACC-HYTE-PCIE50-WW",
-        "description": "[SNOW WHITE] HYTE PCIE50 HYPER RISER",
-        "communicated_date": null,
-        "shipments": [
-            {
-                "eta": "2026-12-07",
-                "quantity": 540
-            }
-        ],
-        "total_quantity": 540
     },
     {
         "group": "Out of Stocks",
@@ -161,35 +138,6 @@
         "total_quantity": 495
     },
     {
-        "group": "2+ Months Out",
-        "sku": "CS-HYTE-Y70-B",
-        "description": "[BLK] HYTE Y70  CASE",
-        "communicated_date": "Late November",
-        "shipments": [
-            {
-                "eta": "2026-11-30",
-                "quantity": 150
-            },
-            {
-                "eta": "2026-11-30",
-                "quantity": 109
-            },
-            {
-                "eta": "2026-12-07",
-                "quantity": 15
-            },
-            {
-                "eta": "2026-12-28",
-                "quantity": 536
-            },
-            {
-                "eta": null,
-                "quantity": 114
-            }
-        ],
-        "total_quantity": 924
-    },
-    {
         "group": "Out of Stocks",
         "sku": "CS-HYTE-Y70-BM",
         "description": null,
@@ -198,34 +146,12 @@
         "total_quantity": 0
     },
     {
-        "group": "Out of Stocks",
-        "sku": "CS-HYTE-Y70-BR",
-        "description": "[BLK/RED] HYTE Y70  CASE",
-        "communicated_date": null,
-        "shipments": [
-            {
-                "eta": "2026-12-07",
-                "quantity": 51
-            },
-            {
-                "eta": "2026-12-28",
-                "quantity": 29
-            }
-        ],
-        "total_quantity": 80
-    },
-    {
         "group": "This Month",
         "sku": "CS-HYTE-Y70-FF14",
-        "description": "HYTE FINAL FANTASY XIV Y70",
+        "description": null,
         "communicated_date": "early December 2026",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 32
-            }
-        ],
-        "total_quantity": 32
+        "shipments": [],
+        "total_quantity": 0
     },
     {
         "group": "Out of Stocks",
@@ -269,75 +195,32 @@
     },
     {
         "group": "This Month",
-        "sku": "CS-HYTE-Y70-SMIKO-WE",
-        "description": null,
-        "communicated_date": "Early December 2026",
-        "shipments": [],
-        "total_quantity": 0
-    },
-    {
-        "group": "2+ Months Out",
-        "sku": "CS-HYTE-Y70-WW",
-        "description": "[WHT/WHT]  HYTE Y70 CASE",
-        "communicated_date": "Late November",
-        "shipments": [
-            {
-                "eta": "2026-11-30",
-                "quantity": 151
-            },
-            {
-                "eta": "2026-12-04",
-                "quantity": 394
-            },
-            {
-                "eta": "2026-12-07",
-                "quantity": 255
-            }
-        ],
-        "total_quantity": 800
-    },
-    {
-        "group": "This Month",
         "sku": "CS-HYTE-Y70TTI-INA",
         "description": "14.9\" HYTE NINOMAE INA'NIS Y70 TOUCH INFINITE",
         "communicated_date": "Q4 2026",
         "shipments": [
             {
-                "eta": "2026-12-07",
-                "quantity": 70
+                "eta": null,
+                "quantity": 100
             }
         ],
-        "total_quantity": 70
+        "total_quantity": 100
     },
     {
         "group": "This Month",
         "sku": "KEY-HYTE-INA",
-        "description": "HYTE NINOMAE INA'NIS KEYCAPS",
+        "description": null,
         "communicated_date": "Q4 2026",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 400
-            },
-            {
-                "eta": "2026-12-07",
-                "quantity": 400
-            }
-        ],
-        "total_quantity": 800
+        "shipments": [],
+        "total_quantity": 0
     },
     {
         "group": "This Month",
         "sku": "KEY-HYTE-P30TH",
-        "description": "HYTE PERSONA 30TH KEYCAPS",
+        "description": null,
         "communicated_date": "Q4 2026",
-        "shipments": [
-            {
-                "eta": "2026-12-04",
-                "quantity": 200
-            }
-        ],
-        "total_quantity": 200
+        "shipments": [],
+        "total_quantity": 0
     },
     {
         "group": "2+ Months Out",
@@ -350,15 +233,10 @@
     {
         "group": "This Month",
         "sku": "KEY-HYTE-SMIKO-BE",
-        "description": "[BLK] HYTE SAKURA MIKO KEYCAP BUNDLE - EARLY BIRD",
+        "description": null,
         "communicated_date": "Early December 2026",
-        "shipments": [
-            {
-                "eta": "2026-11-30",
-                "quantity": 252
-            }
-        ],
-        "total_quantity": 252
+        "shipments": [],
+        "total_quantity": 0
     },
     {
         "group": "This Month",
@@ -371,41 +249,26 @@
     {
         "group": "This Month",
         "sku": "KEY-HYTE-SMIKO-WE",
-        "description": "[WHT] HYTE SAKURA MIKO KEYCAP BUNDLE - EARLY BIRD",
+        "description": null,
         "communicated_date": "Early December 2026",
-        "shipments": [
-            {
-                "eta": "2026-11-30",
-                "quantity": 252
-            }
-        ],
-        "total_quantity": 252
+        "shipments": [],
+        "total_quantity": 0
     },
     {
         "group": "This Month",
         "sku": "MAT-HYTE-P30TH-A",
-        "description": "HYTE DESK MAT \u2013 PERSONA 30TH A",
+        "description": null,
         "communicated_date": "Q4 2026",
-        "shipments": [
-            {
-                "eta": "2026-11-30",
-                "quantity": 400
-            }
-        ],
-        "total_quantity": 400
+        "shipments": [],
+        "total_quantity": 0
     },
     {
         "group": "This Month",
         "sku": "MAT-HYTE-P30TH-B",
-        "description": "HYTE DESK MAT \u2013 PERSONA 30TH B",
+        "description": null,
         "communicated_date": "Q4 2026",
-        "shipments": [
-            {
-                "eta": "2026-11-30",
-                "quantity": 400
-            }
-        ],
-        "total_quantity": 400
+        "shipments": [],
+        "total_quantity": 0
     },
     {
         "group": "Out of Stocks",
