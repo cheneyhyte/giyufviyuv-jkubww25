@@ -17,7 +17,7 @@
         "description": "[SNOW WHITE] HYTE 12V 2x6 SLEEVED PSU CABLE EXTENSION BUNDLE",
         "shipments": [
             {
-                "eta": "2026-12-28",
+                "eta": "2026-12-18",
                 "quantity": 300
             },
             {
@@ -34,10 +34,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 41
+            },
+            {
+                "eta": null,
                 "quantity": 2235
             }
         ],
-        "total_quantity": 2235
+        "total_quantity": 2276
     },
     {
         "category": "FR12S",
@@ -46,10 +50,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 29
+            },
+            {
+                "eta": null,
                 "quantity": 120
             }
         ],
-        "total_quantity": 120
+        "total_quantity": 149
     },
     {
         "category": "FR12SR",
@@ -58,10 +66,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 5
+            },
+            {
+                "eta": null,
                 "quantity": 30
             }
         ],
-        "total_quantity": 30
+        "total_quantity": 35
     },
     {
         "category": "FR12SR",
@@ -70,10 +82,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 5
+            },
+            {
+                "eta": null,
                 "quantity": 30
             }
         ],
-        "total_quantity": 30
+        "total_quantity": 35
     },
     {
         "category": "FR12T",
@@ -82,10 +98,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 23
+            },
+            {
+                "eta": null,
                 "quantity": 2385
             }
         ],
-        "total_quantity": 2385
+        "total_quantity": 2408
     },
     {
         "category": "FR12T",
@@ -94,10 +114,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 17
+            },
+            {
+                "eta": null,
                 "quantity": 270
             }
         ],
-        "total_quantity": 270
+        "total_quantity": 287
     },
     {
         "category": "FR12TR",
@@ -106,10 +130,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 41
+            },
+            {
+                "eta": null,
                 "quantity": 90
             }
         ],
-        "total_quantity": 90
+        "total_quantity": 131
     },
     {
         "category": "FR12TR",
@@ -118,10 +146,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 29
+            },
+            {
+                "eta": null,
                 "quantity": 90
             }
         ],
-        "total_quantity": 90
+        "total_quantity": 119
     },
     {
         "category": "FZ12S",
@@ -130,10 +162,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 43
+            },
+            {
+                "eta": null,
                 "quantity": 180
             }
         ],
-        "total_quantity": 180
+        "total_quantity": 223
     },
     {
         "category": "FZ12S",
@@ -142,10 +178,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 31
+            },
+            {
+                "eta": null,
                 "quantity": 180
             }
         ],
-        "total_quantity": 180
+        "total_quantity": 211
     },
     {
         "category": "FZ12SR",
@@ -154,10 +194,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 17
+            },
+            {
+                "eta": null,
                 "quantity": 60
             }
         ],
-        "total_quantity": 60
+        "total_quantity": 77
     },
     {
         "category": "FZ12SR",
@@ -166,10 +210,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 17
+            },
+            {
+                "eta": null,
                 "quantity": 60
             }
         ],
-        "total_quantity": 60
+        "total_quantity": 77
     },
     {
         "category": "FZ12T",
@@ -178,10 +226,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 31
+            },
+            {
+                "eta": null,
                 "quantity": 390
             }
         ],
-        "total_quantity": 390
+        "total_quantity": 421
     },
     {
         "category": "FZ12T",
@@ -190,10 +242,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 25
+            },
+            {
+                "eta": null,
                 "quantity": 390
             }
         ],
-        "total_quantity": 390
+        "total_quantity": 415
     },
     {
         "category": "FZ12TR",
@@ -202,10 +258,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 41
+            },
+            {
+                "eta": null,
                 "quantity": 120
             }
         ],
-        "total_quantity": 120
+        "total_quantity": 161
     },
     {
         "category": "FZ12TR",
@@ -214,10 +274,38 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 29
+            },
+            {
+                "eta": null,
                 "quantity": 120
             }
         ],
-        "total_quantity": 120
+        "total_quantity": 149
+    },
+    {
+        "category": "R80SE",
+        "sku": "FAN-HYTE-R80SE-BB",
+        "description": "[PITCH BLACK] HYTE R80 SE TRIO LIQUID COOLER",
+        "shipments": [
+            {
+                "eta": null,
+                "quantity": 6
+            }
+        ],
+        "total_quantity": 6
+    },
+    {
+        "category": "R80SE",
+        "sku": "FAN-HYTE-R80SE-WW",
+        "description": "[SNOW WHITE] HYTE R80 SE TRIO LIQUID COOLER",
+        "shipments": [
+            {
+                "eta": null,
+                "quantity": 6
+            }
+        ],
+        "total_quantity": 6
     },
     {
         "category": "Service Parts",
@@ -225,7 +313,7 @@
         "description": "PCIE RISER CABLE-PURPLE 7669C",
         "shipments": [
             {
-                "eta": "2026-12-24",
+                "eta": "2026-12-18",
                 "quantity": 10
             }
         ],
@@ -457,12 +545,12 @@
         "description": "[TARO MILK] HYTE Y50 RGB CASE",
         "shipments": [
             {
-                "eta": "2026-12-28",
-                "quantity": 185
+                "eta": "2026-12-18",
+                "quantity": 80
             },
             {
                 "eta": "2026-12-28",
-                "quantity": 80
+                "quantity": 185
             }
         ],
         "total_quantity": 265
@@ -473,7 +561,7 @@
         "description": "[SNOW WHITE] HYTE Y50 RGB CASE",
         "shipments": [
             {
-                "eta": "2026-12-28",
+                "eta": "2026-12-18",
                 "quantity": 600
             }
         ],
@@ -485,7 +573,7 @@
         "description": "[BLK] HYTE Y70  CASE",
         "shipments": [
             {
-                "eta": "2026-12-28",
+                "eta": "2026-12-18",
                 "quantity": 536
             },
             {
@@ -501,7 +589,7 @@
         "description": "[BLK/RED] HYTE Y70  CASE",
         "shipments": [
             {
-                "eta": "2026-12-28",
+                "eta": "2026-12-18",
                 "quantity": 29
             }
         ],
