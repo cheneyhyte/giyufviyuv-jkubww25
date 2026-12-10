@@ -358,6 +358,10 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 360
+            },
+            {
+                "eta": null,
                 "quantity": 14
             },
             {
@@ -365,7 +369,7 @@
                 "quantity": 360
             }
         ],
-        "total_quantity": 374
+        "total_quantity": 734
     },
     {
         "category": "Uncategorized",
@@ -374,6 +378,10 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 360
+            },
+            {
+                "eta": null,
                 "quantity": 14
             },
             {
@@ -381,7 +389,7 @@
                 "quantity": 360
             }
         ],
-        "total_quantity": 374
+        "total_quantity": 734
     },
     {
         "category": "Uncategorized",
@@ -394,10 +402,10 @@
             },
             {
                 "eta": null,
-                "quantity": 866
+                "quantity": 861
             }
         ],
-        "total_quantity": 878
+        "total_quantity": 873
     },
     {
         "category": "Uncategorized",
@@ -410,10 +418,10 @@
             },
             {
                 "eta": null,
-                "quantity": 863
+                "quantity": 858
             }
         ],
-        "total_quantity": 876
+        "total_quantity": 871
     },
     {
         "category": "Uncategorized",
