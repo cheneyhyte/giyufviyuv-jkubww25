@@ -118,8 +118,12 @@
         "communicated_date": null,
         "shipments": [
             {
+                "eta": "2027-01-15",
+                "quantity": 80
+            },
+            {
                 "eta": null,
-                "quantity": 100
+                "quantity": 20
             }
         ],
         "total_quantity": 100
@@ -200,7 +204,7 @@
         "communicated_date": "Q4 2026",
         "shipments": [
             {
-                "eta": null,
+                "eta": "2027-01-15",
                 "quantity": 100
             }
         ],

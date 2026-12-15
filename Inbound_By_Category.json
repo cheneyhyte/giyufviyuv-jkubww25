@@ -290,10 +290,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 252
+            },
+            {
+                "eta": null,
                 "quantity": 6
             }
         ],
-        "total_quantity": 6
+        "total_quantity": 258
     },
     {
         "category": "R80SE",
@@ -302,10 +306,14 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 252
+            },
+            {
+                "eta": null,
                 "quantity": 6
             }
         ],
-        "total_quantity": 6
+        "total_quantity": 258
     },
     {
         "category": "Service Parts",
@@ -390,6 +398,18 @@
             }
         ],
         "total_quantity": 734
+    },
+    {
+        "category": "Uncategorized",
+        "sku": "CS-HYTE-Y50-P4R",
+        "description": "HYTE P4R Y50",
+        "shipments": [
+            {
+                "eta": null,
+                "quantity": 400
+            }
+        ],
+        "total_quantity": 400
     },
     {
         "category": "Uncategorized",
@@ -509,10 +529,6 @@
         "description": "[PITCH BLACK] IBP Y50 RGB CASE",
         "shipments": [
             {
-                "eta": "2026-12-11",
-                "quantity": 580
-            },
-            {
                 "eta": "2027-01-08",
                 "quantity": 579
             },
@@ -521,7 +537,7 @@
                 "quantity": 581
             }
         ],
-        "total_quantity": 1740
+        "total_quantity": 1160
     },
     {
         "category": "Uncategorized",
@@ -585,7 +601,7 @@
                 "quantity": 536
             },
             {
-                "eta": null,
+                "eta": "2027-01-15",
                 "quantity": 114
             }
         ],
