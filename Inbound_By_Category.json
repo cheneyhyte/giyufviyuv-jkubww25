@@ -284,6 +284,42 @@
         "total_quantity": 149
     },
     {
+        "category": "P4R",
+        "sku": "KEY-HYTE-P4R",
+        "description": "HYTE PERSONA 4 REVIVAL KEYCAPS",
+        "shipments": [
+            {
+                "eta": null,
+                "quantity": 500
+            }
+        ],
+        "total_quantity": 500
+    },
+    {
+        "category": "P4R",
+        "sku": "MAT-HYTE-P4R-1",
+        "description": "HYTE P4R DESK MAT - 1",
+        "shipments": [
+            {
+                "eta": null,
+                "quantity": 300
+            }
+        ],
+        "total_quantity": 300
+    },
+    {
+        "category": "P4R",
+        "sku": "MAT-HYTE-P4R-2",
+        "description": "HYTE P4R DESK MAT - 2",
+        "shipments": [
+            {
+                "eta": null,
+                "quantity": 300
+            }
+        ],
+        "total_quantity": 300
+    },
+    {
         "category": "R80SE",
         "sku": "FAN-HYTE-R80SE-BB",
         "description": "[PITCH BLACK] HYTE R80 SE TRIO LIQUID COOLER",
@@ -406,10 +442,10 @@
         "shipments": [
             {
                 "eta": null,
-                "quantity": 400
+                "quantity": 500
             }
         ],
-        "total_quantity": 400
+        "total_quantity": 500
     },
     {
         "category": "Uncategorized",
@@ -569,27 +605,11 @@
         "description": "[TARO MILK] HYTE Y50 RGB CASE",
         "shipments": [
             {
-                "eta": "2026-12-18",
-                "quantity": 80
-            },
-            {
                 "eta": "2026-12-28",
                 "quantity": 185
             }
         ],
-        "total_quantity": 265
-    },
-    {
-        "category": "y50",
-        "sku": "CS-HYTE-Y50RGB-WW",
-        "description": "[SNOW WHITE] HYTE Y50 RGB CASE",
-        "shipments": [
-            {
-                "eta": "2026-12-18",
-                "quantity": 600
-            }
-        ],
-        "total_quantity": 600
+        "total_quantity": 185
     },
     {
         "category": "y70",
