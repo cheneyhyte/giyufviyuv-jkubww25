@@ -106,10 +106,15 @@
     {
         "group": "Out of Stocks",
         "sku": "ACC-HYTE-USB-HUB",
-        "description": null,
+        "description": "POWERED UNIVERSAL HUB",
         "communicated_date": null,
-        "shipments": [],
-        "total_quantity": 0
+        "shipments": [
+            {
+                "eta": null,
+                "quantity": 40
+            }
+        ],
+        "total_quantity": 40
     },
     {
         "group": "Out of Stocks",

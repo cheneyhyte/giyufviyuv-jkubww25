@@ -601,6 +601,18 @@
     },
     {
         "category": "y50",
+        "sku": "CS-HYTE-Y50RGB-RB",
+        "description": "[BLACK CHERRY] HYTE Y50 RGB CASE",
+        "shipments": [
+            {
+                "eta": null,
+                "quantity": 200
+            }
+        ],
+        "total_quantity": 200
+    },
+    {
+        "category": "y50",
         "sku": "CS-HYTE-Y50RGB-TM",
         "description": "[TARO MILK] HYTE Y50 RGB CASE",
         "shipments": [
