@@ -110,11 +110,15 @@
         "communicated_date": null,
         "shipments": [
             {
-                "eta": null,
+                "eta": "2026-12-29",
                 "quantity": 40
+            },
+            {
+                "eta": null,
+                "quantity": 400
             }
         ],
-        "total_quantity": 40
+        "total_quantity": 440
     },
     {
         "group": "Out of Stocks",
@@ -140,7 +144,7 @@
         "communicated_date": "Week of November 16th",
         "shipments": [
             {
-                "eta": "2026-12-28",
+                "eta": "2027-01-04",
                 "quantity": 495
             }
         ],

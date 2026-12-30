@@ -17,15 +17,11 @@
         "description": "[SNOW WHITE] HYTE 12V 2x6 SLEEVED PSU CABLE EXTENSION BUNDLE",
         "shipments": [
             {
-                "eta": "2026-12-18",
-                "quantity": 300
-            },
-            {
                 "eta": "2027-01-08",
                 "quantity": 220
             }
         ],
-        "total_quantity": 520
+        "total_quantity": 220
     },
     {
         "category": "FR12S",
@@ -353,11 +349,83 @@
     },
     {
         "category": "Service Parts",
-        "sku": "PARTS-Y70-107",
-        "description": "PCIE RISER CABLE-PURPLE 7669C",
+        "sku": "PARTS-Y50-001-P4R",
+        "description": "Y50 P4R-LEFT GLASS ASSEMBLY-CLEAR GLASS+UV PRINT",
         "shipments": [
             {
-                "eta": "2026-12-18",
+                "eta": null,
+                "quantity": 10
+            }
+        ],
+        "total_quantity": 10
+    },
+    {
+        "category": "Service Parts",
+        "sku": "PARTS-Y50-002-P4R",
+        "description": "Y50 P4R-CORNER GLASS ASSEMBLY-CLEAR GLASS+UV PRINT",
+        "shipments": [
+            {
+                "eta": null,
+                "quantity": 10
+            }
+        ],
+        "total_quantity": 10
+    },
+    {
+        "category": "Service Parts",
+        "sku": "PARTS-Y50-003-P4R",
+        "description": "Y50 P4R-FRONT GLASS ASSEMBLY-CLEAR GLASS+UV PRINT",
+        "shipments": [
+            {
+                "eta": null,
+                "quantity": 10
+            }
+        ],
+        "total_quantity": 10
+    },
+    {
+        "category": "Service Parts",
+        "sku": "PARTS-Y50-004-P4R",
+        "description": "Y50 P4R-SIDE PANEL ASSEMBLY-YELLOW3945C +SCREEN PRINT",
+        "shipments": [
+            {
+                "eta": null,
+                "quantity": 10
+            }
+        ],
+        "total_quantity": 10
+    },
+    {
+        "category": "Service Parts",
+        "sku": "PARTS-Y50-005-P4R",
+        "description": "Y50 P4R-TOP PANEL ASSEMBLY-YELLOW3945C+SCREEN PRINT",
+        "shipments": [
+            {
+                "eta": null,
+                "quantity": 10
+            }
+        ],
+        "total_quantity": 10
+    },
+    {
+        "category": "Service Parts",
+        "sku": "PARTS-Y50-007-P4R",
+        "description": "Y50 P4R-USB MODULE-YELLOW 3945C",
+        "shipments": [
+            {
+                "eta": null,
+                "quantity": 10
+            }
+        ],
+        "total_quantity": 10
+    },
+    {
+        "category": "Service Parts",
+        "sku": "PARTS-Y50-008-P4R",
+        "description": "Y50 P4R COLOR STICKER",
+        "shipments": [
+            {
+                "eta": null,
                 "quantity": 10
             }
         ],
@@ -454,6 +522,10 @@
         "shipments": [
             {
                 "eta": null,
+                "quantity": 500
+            },
+            {
+                "eta": null,
                 "quantity": 12
             },
             {
@@ -461,13 +533,17 @@
                 "quantity": 861
             }
         ],
-        "total_quantity": 873
+        "total_quantity": 1373
     },
     {
         "category": "Uncategorized",
         "sku": "CS-HYTE-Y70GT-WW",
         "description": "14.9\" [SNOW WHITE] HYTE Y70 GLOW TOUCH CASE",
         "shipments": [
+            {
+                "eta": null,
+                "quantity": 500
+            },
             {
                 "eta": null,
                 "quantity": 13
@@ -477,7 +553,7 @@
                 "quantity": 858
             }
         ],
-        "total_quantity": 871
+        "total_quantity": 1371
     },
     {
         "category": "Uncategorized",
@@ -589,18 +665,6 @@
     },
     {
         "category": "y50",
-        "sku": "CS-HYTE-Y50RGB-BB",
-        "description": "[PITCH BLACK] HYTE Y50 RGB CASE",
-        "shipments": [
-            {
-                "eta": "2026-12-28",
-                "quantity": 680
-            }
-        ],
-        "total_quantity": 680
-    },
-    {
-        "category": "y50",
         "sku": "CS-HYTE-Y50RGB-RB",
         "description": "[BLACK CHERRY] HYTE Y50 RGB CASE",
         "shipments": [
@@ -617,7 +681,7 @@
         "description": "[TARO MILK] HYTE Y50 RGB CASE",
         "shipments": [
             {
-                "eta": "2026-12-28",
+                "eta": "2027-01-04",
                 "quantity": 185
             }
         ],
@@ -629,26 +693,10 @@
         "description": "[BLK] HYTE Y70  CASE",
         "shipments": [
             {
-                "eta": "2026-12-18",
-                "quantity": 536
-            },
-            {
                 "eta": "2027-01-15",
                 "quantity": 114
             }
         ],
-        "total_quantity": 650
-    },
-    {
-        "category": "y70",
-        "sku": "CS-HYTE-Y70-BR",
-        "description": "[BLK/RED] HYTE Y70  CASE",
-        "shipments": [
-            {
-                "eta": "2026-12-18",
-                "quantity": 29
-            }
-        ],
-        "total_quantity": 29
+        "total_quantity": 114
     }
 ]
