@@ -159,7 +159,7 @@
         "total_quantity": 0
     },
     {
-        "group": "This Month",
+        "group": "2+ Months Out",
         "sku": "CS-HYTE-Y70-FF14",
         "description": null,
         "communicated_date": "early December 2026",
@@ -191,7 +191,7 @@
         "total_quantity": 0
     },
     {
-        "group": "This Month",
+        "group": "2+ Months Out",
         "sku": "CS-HYTE-Y70-SMIKO-BE",
         "description": null,
         "communicated_date": "Early December 2026",
@@ -207,7 +207,7 @@
         "total_quantity": 0
     },
     {
-        "group": "This Month",
+        "group": "2+ Months Out",
         "sku": "CS-HYTE-Y70TTI-INA",
         "description": "14.9\" HYTE NINOMAE INA'NIS Y70 TOUCH INFINITE",
         "communicated_date": "Q4 2026",
@@ -220,7 +220,7 @@
         "total_quantity": 100
     },
     {
-        "group": "This Month",
+        "group": "2+ Months Out",
         "sku": "KEY-HYTE-INA",
         "description": null,
         "communicated_date": "Q4 2026",
@@ -228,7 +228,7 @@
         "total_quantity": 0
     },
     {
-        "group": "This Month",
+        "group": "2+ Months Out",
         "sku": "KEY-HYTE-P30TH",
         "description": null,
         "communicated_date": "Q4 2026",
@@ -244,7 +244,7 @@
         "total_quantity": 0
     },
     {
-        "group": "This Month",
+        "group": "2+ Months Out",
         "sku": "KEY-HYTE-SMIKO-BE",
         "description": null,
         "communicated_date": "Early December 2026",
@@ -252,7 +252,7 @@
         "total_quantity": 0
     },
     {
-        "group": "This Month",
+        "group": "2+ Months Out",
         "sku": "KEY-HYTE-SMIKO-W",
         "description": null,
         "communicated_date": "Early December 2026",
@@ -260,7 +260,7 @@
         "total_quantity": 0
     },
     {
-        "group": "This Month",
+        "group": "2+ Months Out",
         "sku": "KEY-HYTE-SMIKO-WE",
         "description": null,
         "communicated_date": "Early December 2026",
@@ -268,7 +268,7 @@
         "total_quantity": 0
     },
     {
-        "group": "This Month",
+        "group": "2+ Months Out",
         "sku": "MAT-HYTE-P30TH-A",
         "description": null,
         "communicated_date": "Q4 2026",
@@ -276,7 +276,7 @@
         "total_quantity": 0
     },
     {
-        "group": "This Month",
+        "group": "2+ Months Out",
         "sku": "MAT-HYTE-P30TH-B",
         "description": null,
         "communicated_date": "Q4 2026",
